@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gymdot Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #111827;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --fg: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #fafafa;
+      }
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+      color: var(--accent);
+    }
+
+    .last-updated {
+      font-style: italic;
+      color: var(--muted);
+      margin: 0 0 1.75rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 2rem 0 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Gymdot Privacy Policy</h1>
+    <p class="last-updated">Last updated: 6 December 2026</p>
+
+    <p>
+      Gymdot ("the app", "we") is a gym management application operated by
+      RevoraTech. This policy explains what data the app collects and how it is used.
+    </p>
+
+    <h2>Data we collect</h2>
+    <ul>
+      <li><strong>Account data:</strong> name, email address and password (stored as a secure hash by our authentication provider).</li>
+      <li><strong>Profile data:</strong> phone number, date of birth, gender, height, weight, blood group and profile photo if you choose to add them.</li>
+      <li><strong>Gym data:</strong> gym name, membership plan, subscription and payment records, attendance, workout plans, meal plans, diet check-ins, coaching notes, equipment and maintenance records.</li>
+      <li><strong>Health and fitness data you enter:</strong> workouts, body weight, food-diary entries and nutrition totals.</li>
+      <li><strong>Photos you choose to upload</strong> (profile or progress photos).</li>
+    </ul>
+
+    <h2>How we use it</h2>
+    <p>
+      We use this data only to operate Gymdot: to sign you in, show the right data to
+      the right role, manage gym memberships and payments, deliver coaching plans, and
+      show progress statistics. We do not sell personal data and we do not use it for
+      advertising.
+    </p>
+
+    <h2>Who can see it</h2>
+    <p>Access is controlled by role and enforced in the database:</p>
+    <ul>
+      <li><strong>Owners</strong> see gym-wide business, staff and member data.</li>
+      <li><strong>Managers</strong> see operational data according to their permissions.</li>
+      <li><strong>Trainers</strong> see the members they coach.</li>
+      <li><strong>Members</strong> see their own records.</li>
+    </ul>
+
+    <h2>Storage and security</h2>
+    <p>
+      Data is stored in Supabase (PostgreSQL database and object storage) and
+      transmitted over HTTPS. Passwords are handled by Supabase Auth and are never
+      stored in plain text. Access is protected by row-level security policies.
+    </p>
+
+    <h2>Data retention and deletion</h2>
+    <p>
+      You can delete your account in the app: <strong>Profile &rarr; Delete account</strong>. This removes
+      your authentication account and associated app data (cascades), including your
+      avatar. Some records may be retained where required for legal, accounting or
+      fraud-prevention purposes.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      Gymdot is intended for gym staff and adult members. It is not directed at
+      children under 13.
+    </p>
+
+    <h2>Third parties</h2>
+    <p>
+      The app uses Supabase for authentication, database and file storage, and the
+      device's email app to send invites. No advertising or third-party analytics SDK
+      is included.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy: <a href="mailto:support@revoratech.com">support@revoratech.com</a> &larr; replace with your real address.
+    </p>
+  </main>
+</body>
+</html>
