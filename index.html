@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gymdot Privacy Policy</title>
+  <title>Gymdot Privacy Policy — Revora Technologies</title>
   <style>
     :root {
       --bg: #ffffff;
@@ -82,67 +82,95 @@
     <p class="last-updated">Last updated: 6 December 2026</p>
 
     <p>
-      Gymdot ("the app", "we") is a gym management application operated by
-      Revora Technologies. This policy explains what data the app collects and how it is used.
+      Gymdot ("the app", "we", "our") is a gym management application developed and operated by
+      <strong>Revora Technologies</strong>. This policy explains what personal and fitness data the app
+      collects, how it is used, stored, and protected, and how you can manage or delete your data.
     </p>
 
     <h2>Data we collect</h2>
     <ul>
-      <li><strong>Account data:</strong> name, email address and password (stored as a secure hash by our authentication provider).</li>
-      <li><strong>Profile data:</strong> phone number, date of birth, gender, height, weight, blood group and profile photo if you choose to add them.</li>
-      <li><strong>Gym data:</strong> gym name, membership plan, subscription and payment records, attendance, workout plans, meal plans, diet check-ins, coaching notes, equipment and maintenance records.</li>
-      <li><strong>Health and fitness data you enter:</strong> workouts, body weight, food-diary entries and nutrition totals.</li>
-      <li><strong>Photos you choose to upload</strong> (profile or progress photos).</li>
+      <li><strong>Account data:</strong> Name, email address, and password (stored as a secure cryptographic hash by our authentication provider).</li>
+      <li><strong>Profile data:</strong> Phone number, date of birth, gender, height, weight, blood group, and profile photo if you choose to provide them.</li>
+      <li><strong>Gym management data:</strong> Gym name, membership plan, subscription and payment records, attendance logs, workout plans, meal plans, diet check-ins, coaching notes, equipment logs, and maintenance records.</li>
+      <li><strong>Health and fitness data you enter:</strong> Workout logs, body weight measurements, food-diary entries, and nutrition totals.</li>
+      <li><strong>User-uploaded photos:</strong> Profile avatars and fitness progress photos that you explicitly choose to capture or upload.</li>
     </ul>
 
-    <h2>How we use it</h2>
+    <h2>Device permissions</h2>
     <p>
-      We use this data only to operate Gymdot: to sign you in, show the right data to
-      the right role, manage gym memberships and payments, deliver coaching plans, and
-      show progress statistics. We do not sell personal data and we do not use it for
-      advertising.
+      Gymdot only requests device permissions necessary for core functionality:
+    </p>
+    <ul>
+      <li><strong>Camera and Photos / Media Storage:</strong> Accessed only when you choose to take or upload a profile photo or progress photo. We do not access your camera or photo library in the background.</li>
+    </ul>
+
+    <h2>How we use your data</h2>
+    <p>
+      We process your data strictly to operate and deliver Gymdot's features:
+    </p>
+    <ul>
+      <li>Authenticate your account and enforce role-based access control.</li>
+      <li>Manage gym memberships, attendance, and payment tracking.</li>
+      <li>Deliver assigned workout and nutrition plans and display personal progress statistics.</li>
+      <li>Maintain gym operations, equipment schedules, and coaching records.</li>
+    </ul>
+    <p>
+      We do <strong>not</strong> sell or rent your personal data, and we do <strong>not</strong> use your data for advertising or behavioral profiling.
     </p>
 
-    <h2>Who can see it</h2>
-    <p>Access is controlled by role and enforced in the database:</p>
+    <h2>Who can see your data</h2>
+    <p>Access is strictly controlled by user role and enforced at the database level:</p>
     <ul>
-      <li><strong>Owners</strong> see gym-wide business, staff and member data.</li>
-      <li><strong>Managers</strong> see operational data according to their permissions.</li>
-      <li><strong>Trainers</strong> see the members they coach.</li>
-      <li><strong>Members</strong> see their own records.</li>
+      <li><strong>Owners:</strong> View gym-wide business, staff, and member records for their gym.</li>
+      <li><strong>Managers:</strong> View operational data according to permissions granted by the gym owner.</li>
+      <li><strong>Trainers:</strong> View fitness, attendance, and coaching data only for members assigned to them.</li>
+      <li><strong>Members:</strong> View and manage their own personal profile, plans, and fitness logs.</li>
     </ul>
 
     <h2>Storage and security</h2>
     <p>
-      Data is stored in Supabase (PostgreSQL database and object storage) and
-      transmitted over HTTPS. Passwords are handled by Supabase Auth and are never
-      stored in plain text. Access is protected by row-level security policies.
+      All data is hosted on <strong>Supabase</strong> (PostgreSQL database and encrypted object storage) and transmitted exclusively over HTTPS/TLS.
+      Passwords are managed by Supabase Auth and are never stored or accessible in plain text. Database access is isolated using strict Row-Level Security (RLS) policies.
     </p>
 
-    <h2>Data retention and deletion</h2>
+    <h2>Data retention and account deletion</h2>
     <p>
-      You can delete your account in the app: <strong>Profile &rarr; Delete account</strong>. This removes
-      your authentication account and associated app data (cascades), including your
-      avatar. Some records may be retained where required for legal, accounting or
-      fraud-prevention purposes.
+      <strong>Retention timeline:</strong> We retain your active account and fitness data for as long as your account remains active. Upon account deletion, your profile, authentication credentials, fitness logs, and uploaded photos are permanently deleted within <strong>30 days</strong>. Anonymized or legally required billing, tax, and audit records may be retained for up to <strong>7 years</strong> where mandated by applicable accounting, tax, or fraud-prevention laws.
+    </p>
+    <p>
+      <strong>How to delete your account:</strong>
+    </p>
+    <ul>
+      <li><strong>In the app:</strong> Go to <strong>Profile &rarr; Delete account</strong>. This immediately removes your authentication account and triggers cascading deletion of your personal profile, fitness logs, and stored photos.</li>
+      <li><strong>Without the app (Web / Email request):</strong> If you have uninstalled Gymdot or cannot access your account, email <a href="mailto:support@revoratech.com">support@revoratech.com</a> from your registered email address with the subject line <em>"Account Deletion Request"</em>. We will verify your identity and complete the deletion within 30 days.</li>
+    </ul>
+
+    <h2>Your privacy rights</h2>
+    <p>
+      You have the right to access, review, update, or request deletion of your personal data at any time through your in-app profile settings or by contacting us directly.
     </p>
 
-    <h2>Children</h2>
+    <h2>Children's privacy</h2>
     <p>
-      Gymdot is intended for gym staff and adult members. It is not directed at
-      children under 13.
+      Gymdot is intended for gym staff and adult members. It is not directed at children under the age of 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal data from children.
     </p>
 
-    <h2>Third parties</h2>
+    <h2>Third-party services</h2>
     <p>
-      The app uses Supabase for authentication, database and file storage, and the
-      device's email app to send invites. No advertising or third-party analytics SDK
-      is included.
+      Gymdot relies on the following third-party infrastructure to function:
+    </p>
+    <ul>
+      <li><strong>Supabase:</strong> Used for user authentication, PostgreSQL database hosting, and file storage. View the <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a>.</li>
+      <li><strong>Device Email Client:</strong> Used locally on your device when you choose to send gym invitations.</li>
+    </ul>
+    <p>
+      No third-party advertising networks or behavioral analytics SDKs are integrated into Gymdot.
     </p>
 
-    <h2>Contact</h2>
+    <h2>Contact us</h2>
     <p>
-      Questions about this policy: <a href="mailto:revoratechnologies@gmail.com">revoratechnologies@gmail.com</a> &larr; 
+      If you have questions about this Privacy Policy, data protection practices, or account deletion requests, contact <strong>Revora Technologies</strong> at:<br />
+      Email: <a href="mailto:support@revoratech.com">support@revoratech.com</a>
     </p>
   </main>
 </body>
